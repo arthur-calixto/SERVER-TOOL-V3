@@ -1,0 +1,4 @@
+-XX:MaxGCPauseMillis=200
+-XX:+UseStringDeduplication
+-Djape.enable.pre.load.pk=true
+-Djape.supress.joined.columns=true
